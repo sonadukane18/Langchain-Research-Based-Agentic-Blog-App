@@ -1,4 +1,4 @@
-# Agentic Blog Content App ✍️
+# Scalable Multi-Agent Web Application Built Using LangChain
 
 Welcome to the **AI Agentic Content Writer**! This is a simple, powerful application that automatically writes high-quality, well-researched blog posts for you using artificial intelligence. 
 
